@@ -1,4 +1,4 @@
-# Excelerate Program Analytics Dashboard
+# Excelerate Learning Program
 
 An end-to-end data analytics project that turns three raw program datasets into a validated, interactive Looker Studio dashboard. It was built by Team 1 during the **Excelerate Data Visualization Associate Internship** (November 2026).
 
